@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pokeapi": {
+      "command": "/path/to/repo/.venv/bin/python",
+      "args": ["-m", "pokeapi_mcp"],
+      "env": {
+        "POKEAPI_CACHE_ENABLED": "true",
+        "POKEAPI_CACHE_TTL_SECONDS": "2592000"
+      }
+    }
+  }
+}

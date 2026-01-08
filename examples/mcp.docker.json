@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "pokeapi": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-i",
+        "-e",
+        "POKEAPI_CACHE_ENABLED=true",
+        "-e",
+        "POKEAPI_CACHE_TTL_SECONDS=2592000",
+        "-e",
+        "POKEAPI_CACHE_DIR=/cache",
+        "-v",
+        "/absolute/path/to/host/cache/pokeapi-mcp:/cache",
+        "pokeapi-mcp:local"
+      ]
+    }
+  }
+}
